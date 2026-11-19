@@ -1,8 +1,10 @@
 // APP LOGIC & EVENT HANDLERS (script.js)
-import { state, addTask, removeTask, updateTaskStatus } from './state.js';
+import { state, initTasks, addTask, removeTask, updateTaskStatus } from './state.js';
 import { renderTugas } from './ui.js';
 
 export function initApp() {
+    initTasks();
+
     const loginForm = document.getElementById("loginForm");
     const namaUser = document.getElementById("namaUser");
     const salamNama = document.getElementById("salamNama");
@@ -83,6 +85,8 @@ export function initApp() {
             renderTugas(taskHandlers);
         }
     };
+
+    renderTugas(taskHandlers);
 
     // TAMBAH TUGAS BARU
     if (taskForm) {
