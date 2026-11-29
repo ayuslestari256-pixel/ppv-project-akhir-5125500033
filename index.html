@@ -162,3 +162,37 @@
   <script type="module" src="src/main.js"></script>
 </body>
 </html>
+
+
+<!-- ... konten / elemen HTML utama BubuList ... -->
+
+  <script>
+    window.DEMO_KIT = {
+      kunciStorage: ['bubulist:v1'],
+      isiContoh() {
+        const contohTasks = [
+          {
+            id: 'demo-1',
+            judul: 'Siapkan slide & demo BubuList (max 10 hal)',
+            selesai: false
+          },
+          {
+            id: 'demo-2',
+            judul: 'Uji tombol Isi contoh & Reset dengan ?demo=1',
+            selesai: true
+          },
+          {
+            id: 'demo-3',
+            judul: 'Push tag v1.0.0 ke GitHub & unggah PDF ke ETHOL',
+            selesai: false
+          }
+        ];
+        localStorage.setItem('bubulist:v1', JSON.stringify(contohTasks));
+      }
+    };
+  </script>
+  <script src="demo-kit.js"></script>
+
+  <!-- Skrip utama aplikasi kamu ditaruh SETELAH dua baris di atas -->
+  <script type="module" src="./js/app.js"></script>
+</body>
